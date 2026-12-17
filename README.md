@@ -23,6 +23,7 @@
 | [0088-merge-sorted-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -284,6 +285,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
