@@ -64,6 +64,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0912-sort-an-array) |
@@ -283,6 +284,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0191-number-of-1-bits) |
 | [0287-find-the-duplicate-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
