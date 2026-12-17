@@ -147,6 +147,7 @@
 | [0242-valid-anagram](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0344-reverse-string) |
 | [0409-longest-palindrome](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0409-longest-palindrome) |
+| [0412-fizz-buzz](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0415-add-strings) |
 | [1108-defanging-an-ip-address](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1108-defanging-an-ip-address) |
 | [1859-sorting-the-sentence](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1859-sorting-the-sentence) |
@@ -168,12 +169,14 @@
 | [0070-climbing-stairs](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0292-nim-game](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0292-nim-game) |
+| [0412-fizz-buzz](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0415-add-strings) |
 | [0735-asteroid-collision](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0735-asteroid-collision) |
 ## Sliding Window
