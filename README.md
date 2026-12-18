@@ -44,6 +44,7 @@
 | [0912-sort-an-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1389-create-target-array-in-the-given-order) |
 | [1480-running-sum-of-1d-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1512-number-of-good-pairs) |
@@ -98,6 +99,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0409-longest-palindrome) |
 | [0560-subarray-sum-equals-k](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0560-subarray-sum-equals-k) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
@@ -115,6 +117,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0912-sort-an-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0977-squares-of-a-sorted-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1859-sorting-the-sentence](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1859-sorting-the-sentence) |
 | [2785-sort-vowels-in-a-string](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/2785-sort-vowels-in-a-string) |
 ## Counting
@@ -285,6 +288,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0912-sort-an-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Quicksort
 |  |
 | ------- |
