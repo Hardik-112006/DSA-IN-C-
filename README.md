@@ -45,6 +45,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1512-number-of-good-pairs) |
 | [1920-build-array-from-permutation](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1929-concatenation-of-array) |
 ## Binary Search
@@ -96,6 +97,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0409-longest-palindrome) |
 | [0560-subarray-sum-equals-k](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0560-subarray-sum-equals-k) |
+| [1512-number-of-good-pairs](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -119,6 +121,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0347-top-k-frequent-elements) |
+| [1512-number-of-good-pairs](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1512-number-of-good-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -178,6 +181,7 @@
 | [0415-add-strings](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/Hardik-112006/DSA-IN-C-/tree/master/1512-number-of-good-pairs) |
 ## Simulation
 |  |
 | ------- |
